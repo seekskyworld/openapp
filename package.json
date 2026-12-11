@@ -29,9 +29,9 @@
     "check:quality": "node scripts/check-quality.mjs"
   },
   "devDependencies": {
-    "eslint": "10.11.0",
+    "eslint": "10.17.0",
     "prettier": "3.9.8",
     "typescript": "^5.9.3",
-    "typescript-eslint": "8.70.0"
+    "typescript-eslint": "8.75.0"
   }
 }
